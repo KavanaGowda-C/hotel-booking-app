@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Kavana Hotel Booking</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <header>
+        <h1>Kavana Hotel</h1>
+        <p class="subtitle">Book your stay in style</p>
+    </header>
+    <main>
+        <section class="booking-section">
+            <form id="booking-form" class="booking-form">
+                <label for="name">Full Name</label>
+                <input type="text" id="name" placeholder="Enter your name" required>
+
+                <label for="check-in-date">Check-in Date</label>
+                <input type="date" id="check-in-date" required>
+
+                <label for="check-out-date">Check-out Date</label>
+                <input type="date" id="check-out-date" required>
+
+                <label for="room-type">Room Type</label>
+                <select id="room-type" required>
+                    <option value="">Select a room</option>
+                    <option value="Deluxe">Deluxe</option>
+                    <option value="Suite">Suite</option>
+                    <option value="Standard">Standard</option>
+                </select>
+
+                <button type="submit">Book Now</button>
+            </form>
+            <div id="result" class="result"></div>
+        </section>
+    </main>
+    <footer>
+        <p>&copy; 2025 Kavana Hotel. All rights reserved.</p>
+    </footer>
+    <script src="js/app.js"></script>
+</body>
+</html>
